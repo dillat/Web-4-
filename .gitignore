@@ -210,3 +210,8 @@
 !/docs/RETROSPECTIVE.md
 !/docs/RISK_REGISTER.md
 !/docs/TEAMWORK.md
+
+# REPRO-002/003: reviewed helper and aggregate only
+!/scripts/repro_finish.py
+!/results/reproducibility/
+!/results/reproducibility/crf_replications.json
