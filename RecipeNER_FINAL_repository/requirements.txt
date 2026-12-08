@@ -1,0 +1,19 @@
+# RecipeNER v0.9.8 — Python 3.12 / Windows CPU.
+# Direct requirements and explicitly fixed runtime dependencies.
+# Install torch CPU from its official CPU index first (README.md).
+# Full recorded environment: requirements-lock-py312-win-cpu.txt.
+fastapi==0.165.2
+uvicorn==0.56.0
+pydantic==2.14.4
+httpx==0.29.0
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
+joblib==1.6.0
+scikit-learn==1.9.1
+sklearn-crfsuite==0.5.0
+python-crfsuite==0.9.12
+numpy==2.5.5
+torch==2.15.0+cpu
+transformers==4.48.3
+tokenizers==0.21.4
+accelerate==1.16.0
