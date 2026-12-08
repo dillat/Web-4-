@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "При цитировании укажите согласованный состав авторов из AUTHORS.md."
+title: "RecipeNER: извлечение сущностей из русскоязычных кулинарных рецептов"
+authors:
+  - name: "Команда RecipeNER"
+version: "0.9.8"
+type: software
+keywords:
+  - named entity recognition
+  - Russian language
+  - recipes
+  - natural language processing
