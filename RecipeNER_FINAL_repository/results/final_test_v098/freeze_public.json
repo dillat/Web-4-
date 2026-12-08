@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "frozen_at_utc": "2026-12-08T17:14:20.457073+00:00",
+  "service_version": "0.9.8",
+  "models": [
+    "baseline",
+    "crf",
+    "rubert",
+    "baseline_enhanced",
+    "crf_enhanced",
+    "rubert_enhanced"
+  ],
+  "dev": {
+    "path": "data/annotated/dev_gold.jsonl",
+    "sha256": "08bdd2bc276d8980001534781b91690bb9596f834c30f18925b356149eb35782"
+  },
+  "expected_test_sha256": "3647e57995117629c0ca6ff4a34ca54b6a7f64b831b4986e086fbe962617bcd1",
+  "test_examples": 199,
+  "test_recipes": 100,
+  "metric": "strict entity-level micro-F1",
+  "resources": {
+    "train": {
+      "path": "data/splits/train.jsonl",
+      "sha256": "77a230b4102a26d4887563bd0e3d765f710248b55bf38476ce59c7bdb4545b4f",
+      "bytes": 37529897
+    },
+    "crf": {
+      "path": "reports/crf_exp002/crf.joblib",
+      "sha256": "5e7a7d73099d63f81c56ee1d78b2ae8bb243a4bf1d85d421df0c787110eb3531",
+      "bytes": 1636845
+    },
+    "crf_enhanced": {
+      "path": "reports/crf_exp008/crf.joblib",
+      "sha256": "05bdf3bdd8aef2d99ebfcc796dcc5b92325f03814561f02c4c9c042b5e110148",
+      "bytes": 2582840
+    },
+    "rubert/config.json": {
+      "path": "reports/rubert_exp006/model/config.json",
+      "sha256": "5f967df27e6b6cc6c3ce32a0de41e42a37d44c60ff92f02f597042f37b2d6ea9",
+      "bytes": 1246
+    },
+    "rubert/model.safetensors": {
+      "path": "reports/rubert_exp006/model/model.safetensors",
+      "sha256": "9a59858aaaee7722ad20248d09dbb79f0d44b41163e37d2d4dc69febf81b55e0",
+      "bytes": 116404588
+    },
+    "rubert/special_tokens_map.json": {
+      "path": "reports/rubert_exp006/model/special_tokens_map.json",
+      "sha256": "5aa43c2f985a25296d5a5ce621c2f77376ca8091a47993c492fd5460b895b140",
+      "bytes": 732
+    },
+    "rubert/tokenizer.json": {
+      "path": "reports/rubert_exp006/model/tokenizer.json",
+      "sha256": "b6a9f282c732603652189b1fc2f32a2e2578b43927c5cf44a2e3585631419bb0",
+      "bytes": 2413438
+    },
+    "rubert/tokenizer_config.json": {
+      "path": "reports/rubert_exp006/model/tokenizer_config.json",
+      "sha256": "78fcdd00cc1be3d4d779fa6472361e9481112b34b5da273a65fffcb2110f603e",
+      "bytes": 1523
+    },
+    "rubert/training_args.bin": {
+      "path": "reports/rubert_exp006/model/training_args.bin",
+      "sha256": "36f3df40a5eb3b6de37656a467da7508454ee50295ef77a2e43b55d22b8f775b",
+      "bytes": 5777
+    },
+    "rubert/vocab.txt": {
+      "path": "reports/rubert_exp006/model/vocab.txt",
+      "sha256": "f056a69b097422652053bf87565c35543e5d81540ca4b7dddd28de4157a969e0",
+      "bytes": 1080667
+    },
+    "rubert_enhanced/config.json": {
+      "path": "reports/rubert_exp009/model/config.json",
+      "sha256": "5f967df27e6b6cc6c3ce32a0de41e42a37d44c60ff92f02f597042f37b2d6ea9",
+      "bytes": 1246
+    },
+    "rubert_enhanced/model.safetensors": {
+      "path": "reports/rubert_exp009/model/model.safetensors",
+      "sha256": "0a61b28fa3d87ab52f58c982b3dc36c6a4abba1b0f5ab38f21df76e664df4633",
+      "bytes": 116404588
+    },
+    "rubert_enhanced/special_tokens_map.json": {
+      "path": "reports/rubert_exp009/model/special_tokens_map.json",
+      "sha256": "5aa43c2f985a25296d5a5ce621c2f77376ca8091a47993c492fd5460b895b140",
+      "bytes": 732
+    },
+    "rubert_enhanced/tokenizer.json": {
+      "path": "reports/rubert_exp009/model/tokenizer.json",
+      "sha256": "b6a9f282c732603652189b1fc2f32a2e2578b43927c5cf44a2e3585631419bb0",
+      "bytes": 2413438
+    },
+    "rubert_enhanced/tokenizer_config.json": {
+      "path": "reports/rubert_exp009/model/tokenizer_config.json",
+      "sha256": "78fcdd00cc1be3d4d779fa6472361e9481112b34b5da273a65fffcb2110f603e",
+      "bytes": 1523
+    },
+    "rubert_enhanced/training_args.bin": {
+      "path": "reports/rubert_exp009/model/training_args.bin",
+      "sha256": "10882420e1f938ea8770eec0ab3044ca0990c48d2f8e97f2c76a56bc72262b8a",
+      "bytes": 5777
+    },
+    "rubert_enhanced/vocab.txt": {
+      "path": "reports/rubert_exp009/model/vocab.txt",
+      "sha256": "f056a69b097422652053bf87565c35543e5d81540ca4b7dddd28de4157a969e0",
+      "bytes": 1080667
+    }
+  },
+  "source_sha256": {
+    "api/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "api/config.py": "1b8b00d3fccca23b15f0594dea20914848679bd5c360bebb6f42d21c8ec4251a",
+    "api/errors.py": "f54c0d62f647ebf5712332888ed2fdb04ec0c43168e392136271ebbfea407d45",
+    "api/main.py": "90f98e3242988c9db31db38acfe5d42476a65e7643f49a73e046b81bd91de610",
+    "api/model_info.py": "671a165424818ff2c9509b79ce958ae9261bd99991fb3cdc60e9c4def445ca03",
+    "api/model_registry.py": "c05f177de52c3ba35dc90f51c9f1ae0c6e9a4d5ef35043fa28b066f150b942c8",
+    "api/schemas.py": "f405cf85a06a063fd944dfc02881b66ab968e3d433d304bd4b827e54e33fa50d",
+    "frontend/app.js": "a62d7aae0b9727c7187b6c9de04ec5fa79f68a04f7c6779cf9e3cd08945cf3c4",
+    "frontend/index.html": "5eafececbea41661b7e3169222f60035bbe5aff43fcc8788d4a0d8bae6aa6da1",
+    "frontend/style.css": "b18374c2b4b1929521efcbb13802ea974286ead84dd1c934e07328e93e1ce6d7",
+    "nlp/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "nlp/annotation.py": "e48ca37e325d3d99863cb7beaca8c85dc2d6ce380a2c5797453ddfc8799975f3",
+    "nlp/confidence.py": "b7c6df24072549453a2b22cb7ac41d7fb131e9411720f1f1a40f7af0a77b988a",
+    "nlp/crf.py": "87a3c3f85bc20bf73194a31a911f506294e8bbb7413e03bca46f937d86e7432a",
+    "nlp/enhanced/__init__.py": "ee1f8bef38c864812e1f135b44e3370ce091a995680618a07230dc31a9689099",
+    "nlp/enhanced/actions.py": "637429511242a0e6e74a28d59fc4c396b60c83d232a84ba282110d3b6742f2ae",
+    "nlp/enhanced/annotation.py": "d64406e1edb4cce7b8c5f065fca73c9db04973ec380779e4a67851da48b5e608",
+    "nlp/enhanced/annotation_v007b_backup.py": "b5140d10e55c976a0ec5efac2d84304c1ac6523f82ef8728b32687463f1f84df",
+    "nlp/enhanced/combined.py": "143b12792348dda49f34c53f15694de517e5700ec759f6553516322c1d0b3ca7",
+    "nlp/enhanced/ingredients.py": "c704e3bdce807b6be57f01ecf5441429197b835d00806ef3a2756259a1cfa9d3",
+    "nlp/enhanced/quantities.py": "5e7150fcb4ad08fe7b0f0d86aaaa9f1a75558d1146896e79b1ff735817934cb5",
+    "nlp/enhanced/refined.py": "11426985ef330873e409ecae1f8d9e58d36450f9c881c36dadfbe2f48a0b5bc5",
+    "nlp/inference.py": "045c556e0596508b5cc47e93bad32ddd3ca27c80bf54aea8b85f74e1c5b7490b",
+    "nlp/ingredient_names.py": "1a939fcbc2e248d9a19ab2b092c54d897d48a85ff8234700ead1dbf881ad9eab",
+    "nlp/lexicons.py": "c35077958db473c1006ea0c456821e11b984c2aa59048400344b6ed679c2f9ee",
+    "nlp/metrics.py": "8103b3fca6ab40f8f78eacb50efef61d0604a18988fd0b546f23e6d5e363e9fe",
+    "nlp/normalization.py": "f16efcdd791be89f28e83814fb54eb4e38880d46972fb239fb6b42bf9ea1eb8d",
+    "nlp/presentation.py": "4c5738669e920c7e03d8e2f16f30c2bd5d0b2cfb449444ad31c60e8615266bf1",
+    "nlp/quantity_parser.py": "bdf87437a9692729bc849b8e47d5d83fb6ad818e5ea8f4044803b26ce76b958a",
+    "nlp/recipe_items.py": "82838ccd951bd61093eb3d9c1d9cff4629537c1961ab61ba12efaea03cf7b46a",
+    "nlp/reference.py": "85dc0830ec2dde8250d23e4dab8e1946921aa22ceeae23e20cc12322721dd775",
+    "nlp/relations.py": "8d7a9f956bb96aa64124ceb820e9a69a822b191c85b75eb0d2ae1613b3360cf0",
+    "nlp/rubert.py": "a4ad8ee76b8ccbf1f9156a0d641f0580ad510d59cadd5ca74d5cea9c917f6ca1",
+    "nlp/tokenizer.py": "8a8783a460196ff0c504a7ac057c4e39f1b8480a04edec644ef4eeecfed7821b",
+    "nlp/units.py": "49f2ca7914fe9978e725c398ce702bf1dbbb502865fdd9f966abb77c3926f04b",
+    "nlp/validation.py": "442d2a42c3d96dacd7188149500d5991beb857a640c387727e330b2fcfb1127f",
+    "scripts/final_evaluation.py": "5657da7b1ff2fd041333392c4c0e8de686a3678ba4339e54d00fba89de5eaa34"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "pymorphy3": "2.0.6",
+      "pymorphy3-dicts-ru": "2.4.417150.4580142",
+      "joblib": "1.6.0",
+      "scikit-learn": "1.9.1",
+      "sklearn-crfsuite": "0.5.0",
+      "python-crfsuite": "0.9.12",
+      "torch": "2.15.0+cpu",
+      "transformers": "4.48.3",
+      "tokenizers": "0.21.4",
+      "fastapi": "0.165.2",
+      "pydantic": "2.14.4",
+      "numpy": "2.5.5"
+    }
+  },
+  "protocol": {
+    "raw": [
+      "baseline",
+      "crf",
+      "rubert",
+      "baseline_enhanced",
+      "crf_enhanced",
+      "rubert_enhanced"
+    ],
+    "enhanced": [
+      "baseline_enhanced",
+      "crf_enhanced",
+      "rubert_enhanced"
+    ],
+    "seed_training": 42,
+    "test_retraining": false
+  }
+}

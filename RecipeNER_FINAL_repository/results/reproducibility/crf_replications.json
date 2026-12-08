@@ -1,0 +1,27 @@
+{
+  "source": "Two replication_summary.json outputs supplied by project participant; transcribed aggregate only, original files retained locally",
+  "experiment": "EXP-008",
+  "historical_dev_f1": 0.8663627812748715,
+  "historical_training_seconds": 146.97356990000117,
+  "tolerance_absolute_f1": 0.01,
+  "test_used": false,
+  "runs": [
+    {
+      "run_id": "20261209_001431",
+      "replicated_dev_f1": 0.8663627812748715,
+      "delta_percentage_points": 0.0,
+      "within_predeclared_tolerance": true,
+      "training_seconds": 105.98423480000929,
+      "status": "comparable by stated criterion"
+    },
+    {
+      "run_id": "20261209_002030",
+      "replicated_dev_f1": 0.8663627812748715,
+      "delta_percentage_points": 0.0,
+      "within_predeclared_tolerance": true,
+      "training_seconds": 121.86188979999861,
+      "status": "comparable by stated criterion"
+    }
+  ],
+  "limitations": "Same participant computer; exact weights not compared; no independent replication; full training logs not supplied."
+}
