@@ -1,5 +1,7 @@
 # Dataset Card — RecipeNER (Gold v1.0, Train Weak v1/v2)
 
+**Авторы проекта:** [команда RecipeNER](../AUTHORS.md).
+
 Редакция документа: 8 декабря 2026 г., DOCS-001. Версии данных не изменены. Прежняя карточка сохранена в `history/DATASET_CARD_GOLD_v1.md`.
 
 ## 1. Происхождение и назначение

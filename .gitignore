@@ -195,3 +195,18 @@
 !/tests/test_service_v03.py
 !/tests/test_service_v09.py
 !/tests/test_units_v093.py
+
+# DOCS-005–008 / TEAM-001: individually reviewed paths
+!/AUTHORS.md
+!/CITATION.cff
+!/docs/CHECKLIST.md
+!/docs/DEMO.md
+!/docs/FINAL_REPORT.md
+!/docs/GLOSSARY.md
+!/docs/LICENSE_STATUS.md
+!/docs/LIFECYCLE.md
+!/docs/PROJECT_CARD.md
+!/docs/RELATED_WORK.md
+!/docs/RETROSPECTIVE.md
+!/docs/RISK_REGISTER.md
+!/docs/TEAMWORK.md
