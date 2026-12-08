@@ -1,0 +1,562 @@
+{
+  "examples": 199,
+  "micro": {
+    "tp": 4552,
+    "fp": 302,
+    "fn": 2814,
+    "precision": 0.9377832715286362,
+    "recall": 0.617974477328265,
+    "f1": 0.7450081833060557
+  },
+  "macro_f1": 0.7682058824499977,
+  "per_type": {
+    "INGREDIENT": {
+      "tp": 2111,
+      "fp": 273,
+      "fn": 1094,
+      "precision": 0.885486577181208,
+      "recall": 0.6586583463338533,
+      "f1": 0.755412417248166
+    },
+    "QUANTITY": {
+      "tp": 791,
+      "fp": 12,
+      "fn": 189,
+      "precision": 0.9850560398505604,
+      "recall": 0.8071428571428572,
+      "f1": 0.8872686483454851
+    },
+    "UNIT": {
+      "tp": 746,
+      "fp": 3,
+      "fn": 61,
+      "precision": 0.9959946595460614,
+      "recall": 0.9244114002478315,
+      "f1": 0.9588688946015426
+    },
+    "ACTION": {
+      "tp": 801,
+      "fp": 2,
+      "fn": 1396,
+      "precision": 0.9975093399750934,
+      "recall": 0.36458807464724624,
+      "f1": 0.534
+    },
+    "DURATION": {
+      "tp": 103,
+      "fp": 12,
+      "fn": 74,
+      "precision": 0.8956521739130435,
+      "recall": 0.5819209039548022,
+      "f1": 0.7054794520547946
+    }
+  },
+  "token_accuracy": 0.8355844031880876,
+  "confusion": [
+    {
+      "gold": "B-ACTION",
+      "pred": "B-ACTION",
+      "count": 801
+    },
+    {
+      "gold": "B-ACTION",
+      "pred": "O",
+      "count": 1396
+    },
+    {
+      "gold": "B-DURATION",
+      "pred": "B-DURATION",
+      "count": 103
+    },
+    {
+      "gold": "B-DURATION",
+      "pred": "O",
+      "count": 74
+    },
+    {
+      "gold": "B-INGREDIENT",
+      "pred": "B-INGREDIENT",
+      "count": 2145
+    },
+    {
+      "gold": "B-INGREDIENT",
+      "pred": "I-INGREDIENT",
+      "count": 2
+    },
+    {
+      "gold": "B-INGREDIENT",
+      "pred": "O",
+      "count": 1058
+    },
+    {
+      "gold": "B-QUANTITY",
+      "pred": "B-QUANTITY",
+      "count": 791
+    },
+    {
+      "gold": "B-QUANTITY",
+      "pred": "O",
+      "count": 189
+    },
+    {
+      "gold": "B-UNIT",
+      "pred": "B-UNIT",
+      "count": 747
+    },
+    {
+      "gold": "B-UNIT",
+      "pred": "O",
+      "count": 60
+    },
+    {
+      "gold": "I-ACTION",
+      "pred": "O",
+      "count": 3
+    },
+    {
+      "gold": "I-DURATION",
+      "pred": "B-DURATION",
+      "count": 12
+    },
+    {
+      "gold": "I-DURATION",
+      "pred": "I-DURATION",
+      "count": 202
+    },
+    {
+      "gold": "I-DURATION",
+      "pred": "O",
+      "count": 90
+    },
+    {
+      "gold": "I-INGREDIENT",
+      "pred": "B-INGREDIENT",
+      "count": 197
+    },
+    {
+      "gold": "I-INGREDIENT",
+      "pred": "I-INGREDIENT",
+      "count": 447
+    },
+    {
+      "gold": "I-INGREDIENT",
+      "pred": "O",
+      "count": 187
+    },
+    {
+      "gold": "I-QUANTITY",
+      "pred": "B-QUANTITY",
+      "count": 9
+    },
+    {
+      "gold": "I-QUANTITY",
+      "pred": "I-QUANTITY",
+      "count": 150
+    },
+    {
+      "gold": "I-QUANTITY",
+      "pred": "O",
+      "count": 89
+    },
+    {
+      "gold": "I-UNIT",
+      "pred": "I-UNIT",
+      "count": 721
+    },
+    {
+      "gold": "I-UNIT",
+      "pred": "O",
+      "count": 29
+    },
+    {
+      "gold": "O",
+      "pred": "B-ACTION",
+      "count": 2
+    },
+    {
+      "gold": "O",
+      "pred": "B-INGREDIENT",
+      "count": 42
+    },
+    {
+      "gold": "O",
+      "pred": "B-QUANTITY",
+      "count": 3
+    },
+    {
+      "gold": "O",
+      "pred": "B-UNIT",
+      "count": 2
+    },
+    {
+      "gold": "O",
+      "pred": "I-QUANTITY",
+      "count": 1
+    },
+    {
+      "gold": "O",
+      "pred": "O",
+      "count": 11401
+    }
+  ],
+  "by_kind": {
+    "ingredient_list": {
+      "examples": 100,
+      "micro": {
+        "tp": 2302,
+        "fp": 5,
+        "fn": 33,
+        "precision": 0.9978326831382748,
+        "recall": 0.9858672376873662,
+        "f1": 0.991813873330461
+      },
+      "macro_f1": 0.5950362566704576,
+      "per_type": {
+        "INGREDIENT": {
+          "tp": 869,
+          "fp": 4,
+          "fn": 8,
+          "precision": 0.995418098510882,
+          "recall": 0.9908779931584949,
+          "f1": 0.9931428571428572
+        },
+        "QUANTITY": {
+          "tp": 729,
+          "fp": 1,
+          "fn": 13,
+          "precision": 0.9986301369863013,
+          "recall": 0.9824797843665768,
+          "f1": 0.9904891304347827
+        },
+        "UNIT": {
+          "tp": 704,
+          "fp": 0,
+          "fn": 12,
+          "precision": 1.0,
+          "recall": 0.9832402234636871,
+          "f1": 0.9915492957746479
+        },
+        "ACTION": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "DURATION": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "token_accuracy": 0.983141331834785,
+      "confusion": [
+        {
+          "gold": "B-INGREDIENT",
+          "pred": "B-INGREDIENT",
+          "count": 871
+        },
+        {
+          "gold": "B-INGREDIENT",
+          "pred": "O",
+          "count": 6
+        },
+        {
+          "gold": "B-QUANTITY",
+          "pred": "B-QUANTITY",
+          "count": 729
+        },
+        {
+          "gold": "B-QUANTITY",
+          "pred": "O",
+          "count": 13
+        },
+        {
+          "gold": "B-UNIT",
+          "pred": "B-UNIT",
+          "count": 704
+        },
+        {
+          "gold": "B-UNIT",
+          "pred": "O",
+          "count": 12
+        },
+        {
+          "gold": "I-INGREDIENT",
+          "pred": "B-INGREDIENT",
+          "count": 2
+        },
+        {
+          "gold": "I-INGREDIENT",
+          "pred": "I-INGREDIENT",
+          "count": 404
+        },
+        {
+          "gold": "I-INGREDIENT",
+          "pred": "O",
+          "count": 10
+        },
+        {
+          "gold": "I-QUANTITY",
+          "pred": "B-QUANTITY",
+          "count": 1
+        },
+        {
+          "gold": "I-QUANTITY",
+          "pred": "I-QUANTITY",
+          "count": 106
+        },
+        {
+          "gold": "I-QUANTITY",
+          "pred": "O",
+          "count": 5
+        },
+        {
+          "gold": "I-UNIT",
+          "pred": "I-UNIT",
+          "count": 685
+        },
+        {
+          "gold": "I-UNIT",
+          "pred": "O",
+          "count": 11
+        }
+      ]
+    },
+    "instructions": {
+      "examples": 99,
+      "micro": {
+        "tp": 2250,
+        "fp": 297,
+        "fn": 2781,
+        "precision": 0.8833922261484098,
+        "recall": 0.4472271914132379,
+        "f1": 0.5938242280285035
+      },
+      "macro_f1": 0.5805767676313158,
+      "per_type": {
+        "INGREDIENT": {
+          "tp": 1242,
+          "fp": 269,
+          "fn": 1086,
+          "precision": 0.8219722038385175,
+          "recall": 0.5335051546391752,
+          "f1": 0.6470435009116957
+        },
+        "QUANTITY": {
+          "tp": 62,
+          "fp": 11,
+          "fn": 176,
+          "precision": 0.8493150684931506,
+          "recall": 0.2605042016806723,
+          "f1": 0.3987138263665595
+        },
+        "UNIT": {
+          "tp": 42,
+          "fp": 3,
+          "fn": 49,
+          "precision": 0.9333333333333333,
+          "recall": 0.46153846153846156,
+          "f1": 0.6176470588235294
+        },
+        "ACTION": {
+          "tp": 801,
+          "fp": 2,
+          "fn": 1396,
+          "precision": 0.9975093399750934,
+          "recall": 0.36458807464724624,
+          "f1": 0.534
+        },
+        "DURATION": {
+          "tp": 103,
+          "fp": 12,
+          "fn": 74,
+          "precision": 0.8956521739130435,
+          "recall": 0.5819209039548022,
+          "f1": 0.7054794520547946
+        }
+      },
+      "token_accuracy": 0.8053926641370588,
+      "confusion": [
+        {
+          "gold": "B-ACTION",
+          "pred": "B-ACTION",
+          "count": 801
+        },
+        {
+          "gold": "B-ACTION",
+          "pred": "O",
+          "count": 1396
+        },
+        {
+          "gold": "B-DURATION",
+          "pred": "B-DURATION",
+          "count": 103
+        },
+        {
+          "gold": "B-DURATION",
+          "pred": "O",
+          "count": 74
+        },
+        {
+          "gold": "B-INGREDIENT",
+          "pred": "B-INGREDIENT",
+          "count": 1274
+        },
+        {
+          "gold": "B-INGREDIENT",
+          "pred": "I-INGREDIENT",
+          "count": 2
+        },
+        {
+          "gold": "B-INGREDIENT",
+          "pred": "O",
+          "count": 1052
+        },
+        {
+          "gold": "B-QUANTITY",
+          "pred": "B-QUANTITY",
+          "count": 62
+        },
+        {
+          "gold": "B-QUANTITY",
+          "pred": "O",
+          "count": 176
+        },
+        {
+          "gold": "B-UNIT",
+          "pred": "B-UNIT",
+          "count": 43
+        },
+        {
+          "gold": "B-UNIT",
+          "pred": "O",
+          "count": 48
+        },
+        {
+          "gold": "I-ACTION",
+          "pred": "O",
+          "count": 3
+        },
+        {
+          "gold": "I-DURATION",
+          "pred": "B-DURATION",
+          "count": 12
+        },
+        {
+          "gold": "I-DURATION",
+          "pred": "I-DURATION",
+          "count": 202
+        },
+        {
+          "gold": "I-DURATION",
+          "pred": "O",
+          "count": 90
+        },
+        {
+          "gold": "I-INGREDIENT",
+          "pred": "B-INGREDIENT",
+          "count": 195
+        },
+        {
+          "gold": "I-INGREDIENT",
+          "pred": "I-INGREDIENT",
+          "count": 43
+        },
+        {
+          "gold": "I-INGREDIENT",
+          "pred": "O",
+          "count": 177
+        },
+        {
+          "gold": "I-QUANTITY",
+          "pred": "B-QUANTITY",
+          "count": 8
+        },
+        {
+          "gold": "I-QUANTITY",
+          "pred": "I-QUANTITY",
+          "count": 44
+        },
+        {
+          "gold": "I-QUANTITY",
+          "pred": "O",
+          "count": 84
+        },
+        {
+          "gold": "I-UNIT",
+          "pred": "I-UNIT",
+          "count": 36
+        },
+        {
+          "gold": "I-UNIT",
+          "pred": "O",
+          "count": 18
+        },
+        {
+          "gold": "O",
+          "pred": "B-ACTION",
+          "count": 2
+        },
+        {
+          "gold": "O",
+          "pred": "B-INGREDIENT",
+          "count": 42
+        },
+        {
+          "gold": "O",
+          "pred": "B-QUANTITY",
+          "count": 3
+        },
+        {
+          "gold": "O",
+          "pred": "B-UNIT",
+          "count": 2
+        },
+        {
+          "gold": "O",
+          "pred": "I-QUANTITY",
+          "count": 1
+        },
+        {
+          "gold": "O",
+          "pred": "O",
+          "count": 11401
+        }
+      ]
+    }
+  },
+  "error_events": {
+    "missing": 2580,
+    "boundary": 234,
+    "spurious": 49
+  },
+  "model": "crf",
+  "layer": "raw",
+  "split": "test",
+  "partial": false,
+  "experiment": {
+    "experiment": "EXP-002",
+    "label_version": "v1"
+  },
+  "gold_sha256": "3647e57995117629c0ca6ff4a34ca54b6a7f64b831b4986e086fbe962617bcd1",
+  "load_seconds": 2.957916800005478,
+  "core_latency": {
+    "n": 199,
+    "mean_ms": 4.496994974874371,
+    "median_ms": 2.57,
+    "p95_ms": 13.427,
+    "total_seconds": 0.8949020000000001
+  },
+  "full_pipeline_latency": {
+    "n": 199,
+    "mean_ms": 38.46422010060428,
+    "median_ms": 15.372800000477582,
+    "p95_ms": 145.6709000049159,
+    "total_seconds": 7.654379800020251
+  }
+}

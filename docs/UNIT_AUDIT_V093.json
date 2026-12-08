@@ -1,0 +1,27 @@
+{
+  "unit_types": 128,
+  "distinct_forms_and_aliases": 907,
+  "unambiguous_forms": 905,
+  "ambiguous_forms": [
+    "кружка",
+    "кружки"
+  ],
+  "category_counts": {
+    "mass": 8,
+    "volume": 24,
+    "household": 12,
+    "count": 5,
+    "partitive": 52,
+    "package": 26,
+    "ratio": 1
+  },
+  "train_normalized_unit_types": 21,
+  "train_normalized_units_recognized": 21,
+  "train_normalized_unit_occurrences": 33912,
+  "train_raw_nonempty_unit_occurrences": 34012,
+  "train_raw_recognized_occurrences": 33914,
+  "synthetic_diagnostic_cases": 62,
+  "train_raw_unrecognized_occurrences": 98,
+  "train_raw_unrecognized_distinct": 50,
+  "note": "Raw unit strings omitted; original audit stays local."
+}

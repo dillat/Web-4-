@@ -1,0 +1,2581 @@
+{
+  "version": "0.9.3",
+  "audit": {
+    "unit_types": 128,
+    "distinct_forms_and_aliases": 907,
+    "unambiguous_forms": 905,
+    "ambiguous_forms": [
+      "кружка",
+      "кружки"
+    ],
+    "category_counts": {
+      "mass": 8,
+      "volume": 24,
+      "household": 12,
+      "count": 5,
+      "partitive": 52,
+      "package": 26,
+      "ratio": 1
+    },
+    "train_normalized_unit_types": 21,
+    "train_normalized_units_recognized": 21,
+    "train_normalized_unit_occurrences": 33912,
+    "train_raw_nonempty_unit_occurrences": 34012,
+    "train_raw_recognized_occurrences": 33914,
+    "train_raw_unrecognized": {
+      "+ 1/2 стак.": 1,
+      "+ 1/4 стак.": 1,
+      "+150 г": 1,
+      "+250 мл": 1,
+      "+30 г": 1,
+      ", 5 стак.": 2,
+      ", 5 ч. л.": 1,
+      ".": 8,
+      "....3 шт": 1,
+      "...1 ч. л.": 1,
+      "...1,5 ст. л.": 1,
+      "...10 ст. л.": 1,
+      "...2 ст. л.": 3,
+      "...225 г": 1,
+      "...250 г": 2,
+      "...3 ст. л.": 2,
+      "...3 шт": 1,
+      "...30 г": 1,
+      "...300 г": 2,
+      "...4 г": 1,
+      "...4 зуб.": 1,
+      "...4 ст. л.": 2,
+      "...4 шт": 1,
+      "...5 ст. л.": 1,
+      "...5 шт": 1,
+      "...600 г": 2,
+      "...8 ст. л.": 1,
+      "...8 шт": 3,
+      "..1 стак.": 1,
+      "..2 шт": 1,
+      "..2..3 шт": 1,
+      "..40 г": 1,
+      "..5 зуб.": 1,
+      "/4 стак.": 1,
+      "\\2 бан.": 1,
+      "\\2 пуч.": 1,
+      "\\2 ст. л.": 2,
+      "\\2 стак.": 8,
+      "\\2 ч. л.": 16,
+      "\\2 шт": 5,
+      "\\3 стак.": 2,
+      "\\3 ч. л.": 1,
+      "\\4 вилок": 1,
+      "\\4 стак.": 2,
+      "\\4 ч. л.": 3,
+      "\\4 шт": 1,
+      "\\5 пуч.": 1,
+      "г г": 1,
+      "упаковка упак.": 1,
+      "шт+1 шт": 1
+    },
+    "synthetic_diagnostic_cases": 62
+  },
+  "units": [
+    {
+      "key": "г",
+      "category": "mass",
+      "forms": [
+        "грамм",
+        "грамма",
+        "граммов",
+        "грамму",
+        "граммом",
+        "грамме",
+        "граммы",
+        "граммам",
+        "граммами",
+        "граммах"
+      ],
+      "aliases": [
+        "г",
+        "г.",
+        "гр",
+        "гр.",
+        "g"
+      ],
+      "exact_metric_base": "г",
+      "exact_factor": "1",
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "кг",
+      "category": "mass",
+      "forms": [
+        "килограмм",
+        "килограмма",
+        "килограммов",
+        "килограмму",
+        "килограммом",
+        "килограмме",
+        "килограммы",
+        "килограммам",
+        "килограммами",
+        "килограммах"
+      ],
+      "aliases": [
+        "кг",
+        "кг.",
+        "kg"
+      ],
+      "exact_metric_base": "г",
+      "exact_factor": "1000",
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "мг",
+      "category": "mass",
+      "forms": [
+        "миллиграмм",
+        "миллиграмма",
+        "миллиграммов",
+        "миллиграммы",
+        "миллиграмму",
+        "миллиграммом",
+        "миллиграмме",
+        "миллиграммам",
+        "миллиграммами",
+        "миллиграммах"
+      ],
+      "aliases": [
+        "мг",
+        "мг.",
+        "mg"
+      ],
+      "exact_metric_base": "г",
+      "exact_factor": "1/1000",
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "мкг",
+      "category": "mass",
+      "forms": [
+        "микрограмм",
+        "микрограмма",
+        "микрограммов",
+        "микрограммы",
+        "микрограмму",
+        "микрограммом",
+        "микрограмме"
+      ],
+      "aliases": [
+        "мкг",
+        "мкг.",
+        "µg",
+        "μg",
+        "mcg"
+      ],
+      "exact_metric_base": "г",
+      "exact_factor": "1/1000000",
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "ц",
+      "category": "mass",
+      "forms": [
+        "центнер",
+        "центнера",
+        "центнеров",
+        "центнеры"
+      ],
+      "aliases": [
+        "ц",
+        "ц."
+      ],
+      "exact_metric_base": "г",
+      "exact_factor": "100000",
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "т",
+      "category": "mass",
+      "forms": [
+        "тонна",
+        "тонну",
+        "тонны",
+        "тонн",
+        "тонной",
+        "тоннами"
+      ],
+      "aliases": [
+        "т",
+        "т."
+      ],
+      "exact_metric_base": "г",
+      "exact_factor": "1000000",
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "л",
+      "category": "volume",
+      "forms": [
+        "литр",
+        "литра",
+        "литров",
+        "литру",
+        "литром",
+        "литре",
+        "литры",
+        "литрам",
+        "литрами",
+        "литрах"
+      ],
+      "aliases": [
+        "л",
+        "л.",
+        "л-тр",
+        "l",
+        "L"
+      ],
+      "exact_metric_base": "мл",
+      "exact_factor": "1000",
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "мл",
+      "category": "volume",
+      "forms": [
+        "миллилитр",
+        "миллилитра",
+        "миллилитров",
+        "миллилитры",
+        "миллилитру",
+        "миллилитром",
+        "миллилитре",
+        "миллилитрам",
+        "миллилитрами",
+        "миллилитрах"
+      ],
+      "aliases": [
+        "мл",
+        "мл.",
+        "ml"
+      ],
+      "exact_metric_base": "мл",
+      "exact_factor": "1",
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "сл",
+      "category": "volume",
+      "forms": [
+        "сантилитр",
+        "сантилитра",
+        "сантилитров",
+        "сантилитры"
+      ],
+      "aliases": [
+        "сл",
+        "сл.",
+        "cl"
+      ],
+      "exact_metric_base": "мл",
+      "exact_factor": "10",
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "дл",
+      "category": "volume",
+      "forms": [
+        "децилитр",
+        "децилитра",
+        "децилитров",
+        "децилитры"
+      ],
+      "aliases": [
+        "дл",
+        "дл.",
+        "dl"
+      ],
+      "exact_metric_base": "мл",
+      "exact_factor": "100",
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "ст. л.",
+      "category": "volume",
+      "forms": [
+        "столовая ложка",
+        "столовую ложку",
+        "столовой ложки",
+        "столовой ложкой",
+        "столовой ложке",
+        "столовые ложки",
+        "столовых ложек",
+        "столовым ложкам",
+        "столовыми ложками",
+        "столовых ложках"
+      ],
+      "aliases": [
+        "ст. л.",
+        "ст.л.",
+        "ст.л",
+        "ст л",
+        "ст. л",
+        "ст л.",
+        "ст. ложка",
+        "ст. ложки",
+        "ст. ложек",
+        "ст. ложку",
+        "ст ложка",
+        "ст ложки",
+        "ст ложек",
+        "стол. ложка",
+        "стол. ложки",
+        "стол. ложек",
+        "стол. л.",
+        "ст. лож.",
+        "ст.лож.",
+        "ст.ложка",
+        "ст.ложки",
+        "стол.л.",
+        "стол. лож.",
+        "столов. ложка",
+        "столов. ложки",
+        "tbsp",
+        "tbsp."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": "Бытовая мера; не переводить в граммы. Объём зависит от принятого стандарта."
+    },
+    {
+      "key": "ч. л.",
+      "category": "volume",
+      "forms": [
+        "чайная ложка",
+        "чайную ложку",
+        "чайной ложки",
+        "чайной ложкой",
+        "чайной ложке",
+        "чайные ложки",
+        "чайных ложек",
+        "чайным ложкам",
+        "чайными ложками",
+        "чайных ложках"
+      ],
+      "aliases": [
+        "ч. л.",
+        "ч.л.",
+        "ч.л",
+        "ч л",
+        "ч. л",
+        "ч л.",
+        "ч. ложка",
+        "ч. ложки",
+        "ч. ложек",
+        "ч. ложку",
+        "ч ложка",
+        "ч ложки",
+        "ч ложек",
+        "чайн. ложка",
+        "чайн. ложки",
+        "чайн. ложек",
+        "чайн. л.",
+        "ч. лож.",
+        "ч.лож.",
+        "ч.ложка",
+        "ч.ложки",
+        "чайн.л.",
+        "чайн. лож.",
+        "tsp",
+        "tsp."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": "Бытовая мера; не переводить в граммы."
+    },
+    {
+      "key": "дес. л.",
+      "category": "volume",
+      "forms": [
+        "десертная ложка",
+        "десертную ложку",
+        "десертной ложки",
+        "десертной ложкой",
+        "десертной ложке",
+        "десертные ложки",
+        "десертных ложек"
+      ],
+      "aliases": [
+        "дес. л.",
+        "дес.л.",
+        "дес.л",
+        "дес л",
+        "дес. ложка",
+        "дес. ложки",
+        "дес. ложек"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "ложечка",
+      "category": "household",
+      "forms": [
+        "ложечка",
+        "ложечку",
+        "ложечки",
+        "ложечек",
+        "ложечкой",
+        "ложечками"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": "Вид и вместимость ложки не определены."
+    },
+    {
+      "key": "ложка",
+      "category": "household",
+      "forms": [
+        "ложка",
+        "ложку",
+        "ложки",
+        "ложек",
+        "ложкой",
+        "ложке",
+        "ложкам",
+        "ложками",
+        "ложках"
+      ],
+      "aliases": [
+        "лож."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": "Вид ложки неизвестен."
+    },
+    {
+      "key": "стакан",
+      "category": "volume",
+      "forms": [
+        "стакан",
+        "стакана",
+        "стаканов",
+        "стаканы",
+        "стакану",
+        "стаканом",
+        "стакане",
+        "стаканам",
+        "стаканами",
+        "стаканах"
+      ],
+      "aliases": [
+        "стак.",
+        "стак",
+        "ст."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": "Не предполагать 200 или 250 мл."
+    },
+    {
+      "key": "чашка",
+      "category": "volume",
+      "forms": [
+        "чашка",
+        "чашку",
+        "чашки",
+        "чашек",
+        "чашкой",
+        "чашке",
+        "чашкам",
+        "чашками",
+        "чашках"
+      ],
+      "aliases": [
+        "чаш.",
+        "cup",
+        "cups"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "кружка",
+      "category": "volume",
+      "forms": [
+        "кружка",
+        "кружку",
+        "кружки",
+        "кружек",
+        "кружкой",
+        "кружке",
+        "кружками"
+      ],
+      "aliases": [
+        "круж."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "рюмка",
+      "category": "volume",
+      "forms": [
+        "рюмка",
+        "рюмку",
+        "рюмки",
+        "рюмок",
+        "рюмкой",
+        "рюмке"
+      ],
+      "aliases": [
+        "рюм."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "стопка",
+      "category": "volume",
+      "forms": [
+        "стопка",
+        "стопку",
+        "стопки",
+        "стопок",
+        "стопкой",
+        "стопке"
+      ],
+      "aliases": [
+        "стоп."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "мерная ложка",
+      "category": "volume",
+      "forms": [
+        "мерная ложка",
+        "мерную ложку",
+        "мерной ложки",
+        "мерные ложки",
+        "мерных ложек"
+      ],
+      "aliases": [
+        "мерн. ложка",
+        "мерн. л."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "мерный стакан",
+      "category": "volume",
+      "forms": [
+        "мерный стакан",
+        "мерного стакана",
+        "мерных стаканов",
+        "мерные стаканы"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "половник",
+      "category": "volume",
+      "forms": [
+        "половник",
+        "половника",
+        "половников",
+        "половники",
+        "половником"
+      ],
+      "aliases": [
+        "половн."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "черпак",
+      "category": "volume",
+      "forms": [
+        "черпак",
+        "черпака",
+        "черпаков",
+        "черпаки",
+        "черпаком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "щепотка",
+      "category": "household",
+      "forms": [
+        "щепотка",
+        "щепотку",
+        "щепотки",
+        "щепоток",
+        "щепоткой",
+        "щепотке",
+        "щепоткам",
+        "щепотками",
+        "щепотках",
+        "шепотка",
+        "шепотку",
+        "шепотки",
+        "шепоток"
+      ],
+      "aliases": [
+        "щепот.",
+        "щеп.",
+        "щепот"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "горсть",
+      "category": "household",
+      "forms": [
+        "горсть",
+        "горсти",
+        "горстей",
+        "горстью",
+        "горстям",
+        "горстями",
+        "горстях"
+      ],
+      "aliases": [
+        "горст.",
+        "горст"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "горстка",
+      "category": "household",
+      "forms": [
+        "горстка",
+        "горстку",
+        "горстки",
+        "горсток",
+        "горсткой",
+        "горстке",
+        "горстками"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "жменя",
+      "category": "household",
+      "forms": [
+        "жменя",
+        "жменю",
+        "жмени",
+        "жменей",
+        "жменями"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "пригоршня",
+      "category": "household",
+      "forms": [
+        "пригоршня",
+        "пригоршню",
+        "пригоршни",
+        "пригоршней",
+        "пригоршнями"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "капля",
+      "category": "household",
+      "forms": [
+        "капля",
+        "каплю",
+        "капли",
+        "капель",
+        "каплей",
+        "капле",
+        "каплям",
+        "каплями",
+        "каплях"
+      ],
+      "aliases": [
+        "капл.",
+        "кап."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "шт.",
+      "category": "count",
+      "forms": [
+        "штука",
+        "штуку",
+        "штуки",
+        "штук",
+        "штукой",
+        "штуке",
+        "штукам",
+        "штуками",
+        "штуках"
+      ],
+      "aliases": [
+        "шт",
+        "шт.",
+        "pcs",
+        "pc"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "зубчик",
+      "category": "partitive",
+      "forms": [
+        "зубчик",
+        "зубчика",
+        "зубчиков",
+        "зубчики",
+        "зубчику",
+        "зубчиком",
+        "зубчике",
+        "зубчикам",
+        "зубчиками",
+        "зубчиках"
+      ],
+      "aliases": [
+        "зуб.",
+        "зубч.",
+        "зуб"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "зубок",
+      "category": "partitive",
+      "forms": [
+        "зубок",
+        "зубка",
+        "зубков",
+        "зубки",
+        "зубком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "долька",
+      "category": "partitive",
+      "forms": [
+        "долька",
+        "дольку",
+        "дольки",
+        "долек",
+        "долькой",
+        "дольке",
+        "дольками"
+      ],
+      "aliases": [
+        "дол.",
+        "дольк."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "головка",
+      "category": "partitive",
+      "forms": [
+        "головка",
+        "головку",
+        "головки",
+        "головок",
+        "головкой",
+        "головке",
+        "головками"
+      ],
+      "aliases": [
+        "гол.",
+        "голов."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "вилок",
+      "category": "partitive",
+      "forms": [
+        "вилок",
+        "вилка",
+        "вилков",
+        "вилки",
+        "вилком",
+        "вилками"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "кочан",
+      "category": "partitive",
+      "forms": [
+        "кочан",
+        "кочана",
+        "кочанов",
+        "кочаны",
+        "кочаном",
+        "кочане"
+      ],
+      "aliases": [
+        "коч."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "ломтик",
+      "category": "partitive",
+      "forms": [
+        "ломтик",
+        "ломтика",
+        "ломтиков",
+        "ломтики",
+        "ломтиком",
+        "ломтиками"
+      ],
+      "aliases": [
+        "ломт.",
+        "ломтик."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "кусок",
+      "category": "partitive",
+      "forms": [
+        "кусок",
+        "куска",
+        "кусков",
+        "куски",
+        "куском",
+        "кусками"
+      ],
+      "aliases": [
+        "кус."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "кусочек",
+      "category": "partitive",
+      "forms": [
+        "кусочек",
+        "кусочка",
+        "кусочков",
+        "кусочки",
+        "кусочком",
+        "кусочками"
+      ],
+      "aliases": [
+        "кусоч."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "лист",
+      "category": "partitive",
+      "forms": [
+        "лист",
+        "листа",
+        "листов",
+        "листы",
+        "листом",
+        "листами",
+        "листьев",
+        "листья",
+        "листьями"
+      ],
+      "aliases": [
+        "лист."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "листик",
+      "category": "partitive",
+      "forms": [
+        "листик",
+        "листика",
+        "листиков",
+        "листики",
+        "листиком",
+        "листиками"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "веточка",
+      "category": "partitive",
+      "forms": [
+        "веточка",
+        "веточку",
+        "веточки",
+        "веточек",
+        "веточкой",
+        "веточками"
+      ],
+      "aliases": [
+        "веточ.",
+        "вет."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "ветка",
+      "category": "partitive",
+      "forms": [
+        "ветка",
+        "ветку",
+        "ветки",
+        "веток",
+        "веткой",
+        "ветками"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "пучок",
+      "category": "partitive",
+      "forms": [
+        "пучок",
+        "пучка",
+        "пучков",
+        "пучки",
+        "пучком",
+        "пучками"
+      ],
+      "aliases": [
+        "пуч.",
+        "пуч"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "стебель",
+      "category": "partitive",
+      "forms": [
+        "стебель",
+        "стебля",
+        "стеблей",
+        "стебли",
+        "стеблем",
+        "стеблями"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "перо",
+      "category": "partitive",
+      "forms": [
+        "перо",
+        "пера",
+        "перьев",
+        "перья",
+        "пером",
+        "перьями"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "горошина",
+      "category": "partitive",
+      "forms": [
+        "горошина",
+        "горошину",
+        "горошины",
+        "горошин",
+        "горошиной",
+        "горошинами"
+      ],
+      "aliases": [
+        "горош."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "зерно",
+      "category": "partitive",
+      "forms": [
+        "зерно",
+        "зерна",
+        "зерен",
+        "зерном",
+        "зернами"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "семечко",
+      "category": "partitive",
+      "forms": [
+        "семечко",
+        "семечка",
+        "семечек",
+        "семечки",
+        "семечком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "стручок",
+      "category": "partitive",
+      "forms": [
+        "стручок",
+        "стручка",
+        "стручков",
+        "стручки",
+        "стручком",
+        "стручками"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "палочка",
+      "category": "partitive",
+      "forms": [
+        "палочка",
+        "палочку",
+        "палочки",
+        "палочек",
+        "палочкой",
+        "палочками"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "пластинка",
+      "category": "partitive",
+      "forms": [
+        "пластинка",
+        "пластинку",
+        "пластинки",
+        "пластинок",
+        "пластинкой",
+        "пластинками"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "пласт",
+      "category": "partitive",
+      "forms": [
+        "пласт",
+        "пласта",
+        "пластов",
+        "пласты",
+        "пластом",
+        "пластами"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "ломоть",
+      "category": "partitive",
+      "forms": [
+        "ломоть",
+        "ломтя",
+        "ломтей",
+        "ломти",
+        "ломтем",
+        "ломтями"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "слайс",
+      "category": "partitive",
+      "forms": [
+        "слайс",
+        "слайса",
+        "слайсов",
+        "слайсы",
+        "слайсом"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "кубик",
+      "category": "partitive",
+      "forms": [
+        "кубик",
+        "кубика",
+        "кубиков",
+        "кубики",
+        "кубиком",
+        "кубиками"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "соцветие",
+      "category": "partitive",
+      "forms": [
+        "соцветие",
+        "соцветия",
+        "соцветий",
+        "соцветием",
+        "соцветиями"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "кружок",
+      "category": "partitive",
+      "forms": [
+        "кружок",
+        "кружка",
+        "кружков",
+        "кружки",
+        "кружком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": "Омонимия с кружкой; неоднозначные словоформы исключены из автоматического сопоставления."
+    },
+    {
+      "key": "полоска",
+      "category": "partitive",
+      "forms": [
+        "полоска",
+        "полоску",
+        "полоски",
+        "полосок",
+        "полоской"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "корень",
+      "category": "partitive",
+      "forms": [
+        "корень",
+        "корня",
+        "корней",
+        "корни",
+        "корнем",
+        "корнями"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "клубень",
+      "category": "partitive",
+      "forms": [
+        "клубень",
+        "клубня",
+        "клубней",
+        "клубни",
+        "клубнем"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "плод",
+      "category": "partitive",
+      "forms": [
+        "плод",
+        "плода",
+        "плодов",
+        "плоды",
+        "плодом"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "порция",
+      "category": "count",
+      "forms": [
+        "порция",
+        "порцию",
+        "порции",
+        "порций",
+        "порцией",
+        "порциями"
+      ],
+      "aliases": [
+        "порц."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": false,
+      "note": "Только количество ингредиента, не выход блюда."
+    },
+    {
+      "key": "банка",
+      "category": "package",
+      "forms": [
+        "банка",
+        "банку",
+        "банки",
+        "банок",
+        "банкой",
+        "банке",
+        "банками"
+      ],
+      "aliases": [
+        "бан.",
+        "бан"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "бутылка",
+      "category": "package",
+      "forms": [
+        "бутылка",
+        "бутылку",
+        "бутылки",
+        "бутылок",
+        "бутылкой",
+        "бутылке",
+        "бутылками"
+      ],
+      "aliases": [
+        "бут.",
+        "бут"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "пакет",
+      "category": "package",
+      "forms": [
+        "пакет",
+        "пакета",
+        "пакетов",
+        "пакеты",
+        "пакетом",
+        "пакете",
+        "пакетами"
+      ],
+      "aliases": [
+        "пак.",
+        "пакет.",
+        "пак"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "пакетик",
+      "category": "package",
+      "forms": [
+        "пакетик",
+        "пакетика",
+        "пакетиков",
+        "пакетики",
+        "пакетиком",
+        "пакетиками"
+      ],
+      "aliases": [
+        "пакетик."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "пачка",
+      "category": "package",
+      "forms": [
+        "пачка",
+        "пачку",
+        "пачки",
+        "пачек",
+        "пачкой",
+        "пачке",
+        "пачками"
+      ],
+      "aliases": [
+        "пач.",
+        "пач"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "упаковка",
+      "category": "package",
+      "forms": [
+        "упаковка",
+        "упаковку",
+        "упаковки",
+        "упаковок",
+        "упаковкой",
+        "упаковками"
+      ],
+      "aliases": [
+        "упак.",
+        "упак"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "брикет",
+      "category": "package",
+      "forms": [
+        "брикет",
+        "брикета",
+        "брикетов",
+        "брикеты",
+        "брикетом",
+        "брикетами"
+      ],
+      "aliases": [
+        "брик."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "тюбик",
+      "category": "package",
+      "forms": [
+        "тюбик",
+        "тюбика",
+        "тюбиков",
+        "тюбики",
+        "тюбиком",
+        "тюбиками"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "контейнер",
+      "category": "package",
+      "forms": [
+        "контейнер",
+        "контейнера",
+        "контейнеров",
+        "контейнеры",
+        "контейнером"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "коробка",
+      "category": "package",
+      "forms": [
+        "коробка",
+        "коробку",
+        "коробки",
+        "коробок",
+        "коробкой",
+        "коробками"
+      ],
+      "aliases": [
+        "короб."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "коробочка",
+      "category": "package",
+      "forms": [
+        "коробочка",
+        "коробочку",
+        "коробочки",
+        "коробочек",
+        "коробочкой"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "саше",
+      "category": "package",
+      "forms": [
+        "саше"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "флакон",
+      "category": "package",
+      "forms": [
+        "флакон",
+        "флакона",
+        "флаконов",
+        "флаконы",
+        "флаконом"
+      ],
+      "aliases": [
+        "фл."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "плитка",
+      "category": "package",
+      "forms": [
+        "плитка",
+        "плитку",
+        "плитки",
+        "плиток",
+        "плиткой",
+        "плитками"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "батончик",
+      "category": "package",
+      "forms": [
+        "батончик",
+        "батончика",
+        "батончиков",
+        "батончики",
+        "батончиком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "рулон",
+      "category": "package",
+      "forms": [
+        "рулон",
+        "рулона",
+        "рулонов",
+        "рулоны",
+        "рулоном"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "мера",
+      "category": "household",
+      "forms": [
+        "мера",
+        "меру",
+        "меры",
+        "мер",
+        "мерой",
+        "мерами"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": "Объём условной меры не определён."
+    },
+    {
+      "key": "часть",
+      "category": "ratio",
+      "forms": [
+        "часть",
+        "части",
+        "частей",
+        "частью",
+        "частями"
+      ],
+      "aliases": [
+        "част."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": false,
+      "note": "Относительная пропорция, не абсолютное количество."
+    },
+    {
+      "key": "комок",
+      "category": "partitive",
+      "forms": [
+        "комок",
+        "комка",
+        "комков",
+        "комки",
+        "комком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "шарик",
+      "category": "partitive",
+      "forms": [
+        "шарик",
+        "шарика",
+        "шариков",
+        "шарики",
+        "шариком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "брусок",
+      "category": "partitive",
+      "forms": [
+        "брусок",
+        "бруска",
+        "брусков",
+        "бруски",
+        "бруском"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "брусочек",
+      "category": "partitive",
+      "forms": [
+        "брусочек",
+        "брусочка",
+        "брусочков",
+        "брусочки",
+        "брусочком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "половинка",
+      "category": "partitive",
+      "forms": [
+        "половинка",
+        "половинку",
+        "половинки",
+        "половинок",
+        "половинкой"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "четвертинка",
+      "category": "partitive",
+      "forms": [
+        "четвертинка",
+        "четвертинку",
+        "четвертинки",
+        "четвертинок",
+        "четвертинкой"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "ягода",
+      "category": "partitive",
+      "forms": [
+        "ягода",
+        "ягоду",
+        "ягоды",
+        "ягод",
+        "ягодой",
+        "ягодами"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "ягодка",
+      "category": "partitive",
+      "forms": [
+        "ягодка",
+        "ягодку",
+        "ягодки",
+        "ягодок",
+        "ягодкой"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "орешек",
+      "category": "partitive",
+      "forms": [
+        "орешек",
+        "орешка",
+        "орешков",
+        "орешки",
+        "орешком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "ядро",
+      "category": "partitive",
+      "forms": [
+        "ядро",
+        "ядра",
+        "ядер",
+        "ядром",
+        "ядрами"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "сегмент",
+      "category": "partitive",
+      "forms": [
+        "сегмент",
+        "сегмента",
+        "сегментов",
+        "сегменты",
+        "сегментом"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "пластина",
+      "category": "partitive",
+      "forms": [
+        "пластина",
+        "пластину",
+        "пластины",
+        "пластин",
+        "пластиной"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "шайба",
+      "category": "partitive",
+      "forms": [
+        "шайба",
+        "шайбу",
+        "шайбы",
+        "шайб",
+        "шайбой"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "чипс",
+      "category": "partitive",
+      "forms": [
+        "чипс",
+        "чипса",
+        "чипсов",
+        "чипсы",
+        "чипсом"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "стручочек",
+      "category": "partitive",
+      "forms": [
+        "стручочек",
+        "стручочка",
+        "стручочков",
+        "стручочки"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "кисть",
+      "category": "partitive",
+      "forms": [
+        "кисть",
+        "кисти",
+        "кистей",
+        "кистью",
+        "кистями"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "гроздь",
+      "category": "partitive",
+      "forms": [
+        "гроздь",
+        "грозди",
+        "гроздей",
+        "гроздью",
+        "гроздями"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "початок",
+      "category": "partitive",
+      "forms": [
+        "початок",
+        "початка",
+        "початков",
+        "початки",
+        "початком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "связка",
+      "category": "partitive",
+      "forms": [
+        "связка",
+        "связку",
+        "связки",
+        "связок",
+        "связкой"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "лепесток",
+      "category": "partitive",
+      "forms": [
+        "лепесток",
+        "лепестка",
+        "лепестков",
+        "лепестки",
+        "лепестком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "пробка",
+      "category": "household",
+      "forms": [
+        "пробка",
+        "пробку",
+        "пробки",
+        "пробок",
+        "пробкой"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "колпачок",
+      "category": "household",
+      "forms": [
+        "колпачок",
+        "колпачка",
+        "колпачков",
+        "колпачки",
+        "колпачком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "миска",
+      "category": "volume",
+      "forms": [
+        "миска",
+        "миску",
+        "миски",
+        "мисок",
+        "миской"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "пиала",
+      "category": "volume",
+      "forms": [
+        "пиала",
+        "пиалу",
+        "пиалы",
+        "пиал",
+        "пиалой"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "ковш",
+      "category": "volume",
+      "forms": [
+        "ковш",
+        "ковша",
+        "ковшей",
+        "ковши",
+        "ковшом"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "чарка",
+      "category": "volume",
+      "forms": [
+        "чарка",
+        "чарку",
+        "чарки",
+        "чарок",
+        "чаркой"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "бутыль",
+      "category": "package",
+      "forms": [
+        "бутыль",
+        "бутыли",
+        "бутылей",
+        "бутылью"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "баночка",
+      "category": "package",
+      "forms": [
+        "баночка",
+        "баночку",
+        "баночки",
+        "баночек",
+        "баночкой"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "бутылочка",
+      "category": "package",
+      "forms": [
+        "бутылочка",
+        "бутылочку",
+        "бутылочки",
+        "бутылочек",
+        "бутылочкой"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "баллон",
+      "category": "package",
+      "forms": [
+        "баллон",
+        "баллона",
+        "баллонов",
+        "баллоны",
+        "баллоном"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "пенал",
+      "category": "package",
+      "forms": [
+        "пенал",
+        "пенала",
+        "пеналов",
+        "пеналы",
+        "пеналом"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "лоток",
+      "category": "package",
+      "forms": [
+        "лоток",
+        "лотка",
+        "лотков",
+        "лотки",
+        "лотком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "стик",
+      "category": "package",
+      "forms": [
+        "стик",
+        "стика",
+        "стиков",
+        "стики",
+        "стиком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "бокс",
+      "category": "package",
+      "forms": [
+        "бокс",
+        "бокса",
+        "боксов",
+        "боксы",
+        "боксом"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "мешочек",
+      "category": "package",
+      "forms": [
+        "мешочек",
+        "мешочка",
+        "мешочков",
+        "мешочки",
+        "мешочком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "сверток",
+      "category": "package",
+      "forms": [
+        "сверток",
+        "свертка",
+        "свертков",
+        "свертки",
+        "свертком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "десяток",
+      "category": "count",
+      "forms": [
+        "десяток",
+        "десятка",
+        "десятков",
+        "десятки",
+        "десятком"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": "10 предметов в десятке; исходная единица сохраняется."
+    },
+    {
+      "key": "сотня",
+      "category": "count",
+      "forms": [
+        "сотня",
+        "сотню",
+        "сотни",
+        "сотен",
+        "сотней"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": "100 предметов в сотне; исходная единица сохраняется."
+    },
+    {
+      "key": "дюжина",
+      "category": "count",
+      "forms": [
+        "дюжина",
+        "дюжину",
+        "дюжины",
+        "дюжин",
+        "дюжиной"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": "Число единиц в дюжине равно 12; сохранять исходную меру в интерфейсе."
+    },
+    {
+      "key": "щепоть",
+      "category": "household",
+      "forms": [
+        "щепоть",
+        "щепоти",
+        "щепотей",
+        "щепотью"
+      ],
+      "aliases": [],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": true,
+      "note": ""
+    },
+    {
+      "key": "фунт",
+      "category": "mass",
+      "forms": [
+        "фунт",
+        "фунта",
+        "фунтов",
+        "фунты"
+      ],
+      "aliases": [
+        "lb",
+        "lbs"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": false,
+      "note": "Без конвертации: исторические и современные фунты различаются."
+    },
+    {
+      "key": "унция",
+      "category": "mass",
+      "forms": [
+        "унция",
+        "унцию",
+        "унции",
+        "унций",
+        "унцией"
+      ],
+      "aliases": [
+        "oz"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": false,
+      "note": "Не путать с жидкой унцией; стандарт не определён."
+    },
+    {
+      "key": "жидкая унция",
+      "category": "volume",
+      "forms": [
+        "жидкая унция",
+        "жидкую унцию",
+        "жидкие унции",
+        "жидких унций"
+      ],
+      "aliases": [
+        "fl oz",
+        "fl. oz."
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "пинта",
+      "category": "volume",
+      "forms": [
+        "пинта",
+        "пинту",
+        "пинты",
+        "пинт"
+      ],
+      "aliases": [
+        "pt"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": false,
+      "note": "Британская и американская пинты различаются."
+    },
+    {
+      "key": "кварта",
+      "category": "volume",
+      "forms": [
+        "кварта",
+        "кварту",
+        "кварты",
+        "кварт"
+      ],
+      "aliases": [
+        "qt"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": false,
+      "note": ""
+    },
+    {
+      "key": "галлон",
+      "category": "volume",
+      "forms": [
+        "галлон",
+        "галлона",
+        "галлонов",
+        "галлоны"
+      ],
+      "aliases": [
+        "gal"
+      ],
+      "exact_metric_base": null,
+      "exact_factor": null,
+      "implicit_one_allowed": false,
+      "note": ""
+    }
+  ],
+  "countable_wordforms": [
+    "абрикос",
+    "абрикоса",
+    "абрикосов",
+    "авокадо",
+    "ананас",
+    "ананаса",
+    "ананасов",
+    "апельсин",
+    "апельсина",
+    "апельсинов",
+    "апельсины",
+    "баклажан",
+    "баклажана",
+    "баклажанов",
+    "баклажаны",
+    "банан",
+    "банана",
+    "бананов",
+    "бананы",
+    "белка",
+    "белками",
+    "белки",
+    "белков",
+    "белком",
+    "белок",
+    "булочек",
+    "булочка",
+    "булочки",
+    "груш",
+    "груша",
+    "грушей",
+    "груши",
+    "грушу",
+    "желтка",
+    "желтками",
+    "желтки",
+    "желтков",
+    "желтком",
+    "желток",
+    "кабачка",
+    "кабачки",
+    "кабачков",
+    "кабачок",
+    "картофелин",
+    "картофелина",
+    "картофелину",
+    "картофелины",
+    "киви",
+    "корж",
+    "коржа",
+    "коржей",
+    "коржи",
+    "лайм",
+    "лайма",
+    "лаймов",
+    "лимон",
+    "лимона",
+    "лимонов",
+    "лимоны",
+    "луковиц",
+    "луковица",
+    "луковицу",
+    "луковицы",
+    "манго",
+    "мандарин",
+    "мандарина",
+    "мандаринов",
+    "моркови",
+    "морковка",
+    "морковки",
+    "морковку",
+    "морковок",
+    "морковь",
+    "огурец",
+    "огурца",
+    "огурцов",
+    "огурцы",
+    "персик",
+    "персика",
+    "персиков",
+    "помидор",
+    "помидора",
+    "помидоров",
+    "помидоры",
+    "редиска",
+    "редиски",
+    "редисок",
+    "сарделек",
+    "сарделька",
+    "сардельки",
+    "свекла",
+    "свеклу",
+    "свеклы",
+    "свекол",
+    "слив",
+    "слива",
+    "сливы",
+    "сосиска",
+    "сосиски",
+    "сосисок",
+    "томат",
+    "томата",
+    "томатов",
+    "томаты",
+    "финик",
+    "финика",
+    "финики",
+    "фиников",
+    "шампиньон",
+    "шампиньона",
+    "шампиньонов",
+    "шампиньоны",
+    "яблок",
+    "яблока",
+    "яблоками",
+    "яблоки",
+    "яблоко",
+    "яблоком",
+    "яиц",
+    "яйца",
+    "яйцами",
+    "яйцах",
+    "яйце",
+    "яйцо",
+    "яйцом",
+    "яйцу"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "EXP-008",
+  "source_file": "metrics(9).json",
+  "description": "CRF v2",
+  "data": "Weak v2",
+  "date": null,
+  "examples": 200,
+  "micro": {
+    "tp": 5987,
+    "fp": 331,
+    "fn": 1516,
+    "precision": 0.9476100031655588,
+    "recall": 0.7979474876715981,
+    "f1": 0.8663627812748715
+  },
+  "macro_f1": 0.8527740510587414,
+  "per_type": {
+    "INGREDIENT": {
+      "tp": 2689,
+      "fp": 234,
+      "fn": 542,
+      "precision": 0.9199452617174136,
+      "recall": 0.8322500773754256,
+      "f1": 0.8739031524211895
+    },
+    "QUANTITY": {
+      "tp": 828,
+      "fp": 33,
+      "fn": 151,
+      "precision": 0.9616724738675958,
+      "recall": 0.8457609805924413,
+      "f1": 0.9
+    },
+    "UNIT": {
+      "tp": 773,
+      "fp": 16,
+      "fn": 70,
+      "precision": 0.9797211660329531,
+      "recall": 0.9169632265717675,
+      "f1": 0.9473039215686274
+    },
+    "ACTION": {
+      "tp": 1566,
+      "fp": 32,
+      "fn": 670,
+      "precision": 0.9799749687108886,
+      "recall": 0.7003577817531306,
+      "f1": 0.8169014084507041
+    },
+    "DURATION": {
+      "tp": 131,
+      "fp": 16,
+      "fn": 83,
+      "precision": 0.891156462585034,
+      "recall": 0.6121495327102804,
+      "f1": 0.7257617728531857
+    }
+  },
+  "token_accuracy": 0.9045035268583831,
+  "partial": false,
+  "train_sha256": "8cbffdf93d445ba63f39a32e778b9a37302014edc3bf104c9123a18d9014ecfc",
+  "dev_sha256": "08bdd2bc276d8980001534781b91690bb9596f834c30f18925b356149eb35782",
+  "training_seconds": 146.97356990000117,
+  "inference_seconds": 0.3042397999961395,
+  "train_examples": 9237,
+  "seed": 42,
+  "versions": {
+    "sklearn-crfsuite": "0.5.0",
+    "python-crfsuite": "0.9.12",
+    "joblib": "1.6.0"
+  }
+}

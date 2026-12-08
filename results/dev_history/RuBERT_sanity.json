@@ -1,0 +1,75 @@
+{
+  "id": "RuBERT sanity",
+  "source_file": "metrics(2).json",
+  "description": "500 текстов, 3 эпохи, batch 16",
+  "data": "Weak v1",
+  "date": null,
+  "examples": 200,
+  "micro": {
+    "tp": 1822,
+    "fp": 1109,
+    "fn": 5681,
+    "precision": 0.6216308427157966,
+    "recall": 0.24283619885379182,
+    "f1": 0.3492428598811577
+  },
+  "macro_f1": 0.35804052588317015,
+  "per_type": {
+    "INGREDIENT": {
+      "tp": 513,
+      "fp": 900,
+      "fn": 2718,
+      "precision": 0.3630573248407643,
+      "recall": 0.15877437325905291,
+      "f1": 0.22093023255813954
+    },
+    "QUANTITY": {
+      "tp": 673,
+      "fp": 100,
+      "fn": 306,
+      "precision": 0.8706338939197931,
+      "recall": 0.6874361593462717,
+      "f1": 0.7682648401826484
+    },
+    "UNIT": {
+      "tp": 636,
+      "fp": 109,
+      "fn": 207,
+      "precision": 0.8536912751677852,
+      "recall": 0.7544483985765125,
+      "f1": 0.801007556675063
+    },
+    "ACTION": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2236,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "DURATION": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 214,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "token_accuracy": 0.6878278169650931,
+  "partial": true,
+  "train_sha256": "4ee71509ced56779c676ee0f92e3d4a6970cbb9c2717c95a4ee82dc08ca595f2",
+  "dev_sha256": "08bdd2bc276d8980001534781b91690bb9596f834c30f18925b356149eb35782",
+  "training_seconds": 218.54887569999846,
+  "inference_seconds": 3.8214316999983566,
+  "train_examples": 500,
+  "chunks": 601,
+  "seed": 42,
+  "base_model": "cointegrated/rubert-tiny2",
+  "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "transformers": "4.48.3",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+  }
+}

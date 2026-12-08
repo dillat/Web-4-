@@ -1,0 +1,586 @@
+[
+  {
+    "id": "N01",
+    "text": "200г муки",
+    "expected": {
+      "name": "муки",
+      "kind": "exact",
+      "value": 200,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "N02",
+    "text": "1,5 г соли",
+    "expected": {
+      "name": "соли",
+      "kind": "exact",
+      "value": 1.5,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "N03",
+    "text": "1.5 г соли",
+    "expected": {
+      "name": "соли",
+      "kind": "exact",
+      "value": 1.5,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "N04",
+    "text": "1 000 г муки",
+    "expected": {
+      "name": "муки",
+      "kind": "exact",
+      "value": 1000,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "N05",
+    "text": "1 000,5 г муки",
+    "expected": {
+      "name": "муки",
+      "kind": "exact",
+      "value": 1000.5,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "N06",
+    "text": "двести пятьдесят граммов муки",
+    "expected": {
+      "name": "муки",
+      "kind": "exact",
+      "value": 250,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "N07",
+    "text": "одна тысяча двести граммов муки",
+    "expected": {
+      "name": "муки",
+      "kind": "exact",
+      "value": 1200,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "N08",
+    "text": "около двухсот граммов муки",
+    "expected": {
+      "name": "муки",
+      "kind": "exact",
+      "value": 200,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "F01",
+    "text": "½ ч.л. перца",
+    "expected": {
+      "name": "перца",
+      "kind": "exact",
+      "value": 0.5,
+      "unit": "ч. л."
+    }
+  },
+  {
+    "id": "F02",
+    "text": "1½ ч. л. соли",
+    "expected": {
+      "name": "соли",
+      "kind": "exact",
+      "value": 1.5,
+      "unit": "ч. л."
+    }
+  },
+  {
+    "id": "F03",
+    "text": "1 1/2 стакана воды",
+    "expected": {
+      "name": "воды",
+      "kind": "exact",
+      "value": 1.5,
+      "unit": "стакан"
+    }
+  },
+  {
+    "id": "F04",
+    "text": "три восьмых стакана воды",
+    "expected": {
+      "name": "воды",
+      "kind": "exact",
+      "value": 0.375,
+      "unit": "стакан"
+    }
+  },
+  {
+    "id": "F05",
+    "text": "две целых пять десятых стакана воды",
+    "expected": {
+      "name": "воды",
+      "kind": "exact",
+      "value": 2.5,
+      "unit": "стакан"
+    }
+  },
+  {
+    "id": "F06",
+    "text": "полстакана молока",
+    "expected": {
+      "name": "молока",
+      "kind": "exact",
+      "value": 0.5,
+      "unit": "стакан"
+    }
+  },
+  {
+    "id": "F07",
+    "text": "пол чайной ложки перца",
+    "expected": {
+      "name": "перца",
+      "kind": "exact",
+      "value": 0.5,
+      "unit": "ч. л."
+    }
+  },
+  {
+    "id": "F08",
+    "text": "половина лимона",
+    "expected": {
+      "name": "лимона",
+      "kind": "exact",
+      "value": 0.5,
+      "unit": "шт."
+    }
+  },
+  {
+    "id": "F09",
+    "text": "пол-лимона",
+    "expected": {
+      "name": "лимона",
+      "kind": "exact",
+      "value": 0.5,
+      "unit": "шт."
+    }
+  },
+  {
+    "id": "F10",
+    "text": "три четверти стакана молока",
+    "expected": {
+      "name": "молока",
+      "kind": "exact",
+      "value": 0.75,
+      "unit": "стакан"
+    }
+  },
+  {
+    "id": "U01",
+    "text": "2 ст.л соли",
+    "expected": {
+      "name": "соли",
+      "kind": "exact",
+      "value": 2,
+      "unit": "ст. л."
+    }
+  },
+  {
+    "id": "U02",
+    "text": "1 ст л соли",
+    "expected": {
+      "name": "соли",
+      "kind": "exact",
+      "value": 1,
+      "unit": "ст. л."
+    }
+  },
+  {
+    "id": "U03",
+    "text": "1 ст. ложка соли",
+    "expected": {
+      "name": "соли",
+      "kind": "exact",
+      "value": 1,
+      "unit": "ст. л."
+    }
+  },
+  {
+    "id": "U04",
+    "text": "2 ч. ложки перца",
+    "expected": {
+      "name": "перца",
+      "kind": "exact",
+      "value": 2,
+      "unit": "ч. л."
+    }
+  },
+  {
+    "id": "U05",
+    "text": "щепотку соли",
+    "expected": {
+      "name": "соли",
+      "kind": "exact",
+      "value": 1,
+      "unit": "щепотка"
+    }
+  },
+  {
+    "id": "U06",
+    "text": "пять щепоток соли",
+    "expected": {
+      "name": "соли",
+      "kind": "exact",
+      "value": 5,
+      "unit": "щепотка"
+    }
+  },
+  {
+    "id": "U07",
+    "text": "горстка орехов",
+    "expected": {
+      "name": "орехов",
+      "kind": "exact",
+      "value": 1,
+      "unit": "горстка"
+    }
+  },
+  {
+    "id": "U08",
+    "text": "две горсти зелени",
+    "expected": {
+      "name": "зелени",
+      "kind": "exact",
+      "value": 2,
+      "unit": "горсть"
+    }
+  },
+  {
+    "id": "U09",
+    "text": "четыре капли сока",
+    "expected": {
+      "name": "сока",
+      "kind": "exact",
+      "value": 4,
+      "unit": "капля"
+    }
+  },
+  {
+    "id": "U10",
+    "text": "одна головка чеснока",
+    "expected": {
+      "name": "чеснока",
+      "kind": "exact",
+      "value": 1,
+      "unit": "головка"
+    }
+  },
+  {
+    "id": "U11",
+    "text": "две веточки тимьяна",
+    "expected": {
+      "name": "тимьяна",
+      "kind": "exact",
+      "value": 2,
+      "unit": "веточка"
+    }
+  },
+  {
+    "id": "U12",
+    "text": "4 горошины перца",
+    "expected": {
+      "name": "перца",
+      "kind": "exact",
+      "value": 4,
+      "unit": "горошина"
+    }
+  },
+  {
+    "id": "U13",
+    "text": "2 литра воды",
+    "expected": {
+      "name": "воды",
+      "kind": "exact",
+      "value": 2,
+      "unit": "л"
+    }
+  },
+  {
+    "id": "U14",
+    "text": "2 кружки молока",
+    "expected": {
+      "name": "молока",
+      "kind": "exact",
+      "value": 2,
+      "unit": "кружка"
+    }
+  },
+  {
+    "id": "U15",
+    "text": "2 кружка лимона",
+    "expected": {
+      "name": "лимона",
+      "kind": "exact",
+      "value": 2,
+      "unit": "кружок"
+    }
+  },
+  {
+    "id": "U16",
+    "text": "пучок укропа",
+    "expected": {
+      "name": "укропа",
+      "kind": "exact",
+      "value": 1,
+      "unit": "пучок"
+    }
+  },
+  {
+    "id": "U17",
+    "text": "два яйца",
+    "expected": {
+      "name": "яйца",
+      "kind": "exact",
+      "value": 2,
+      "unit": "шт."
+    }
+  },
+  {
+    "id": "U18",
+    "text": "три яичных желтка",
+    "expected": {
+      "name": "яичных желтка",
+      "kind": "exact",
+      "value": 3,
+      "unit": "шт."
+    }
+  },
+  {
+    "id": "U19",
+    "text": "один яичный белок",
+    "expected": {
+      "name": "яичный белок",
+      "kind": "exact",
+      "value": 1,
+      "unit": "шт."
+    }
+  },
+  {
+    "id": "U20",
+    "text": "200 муки",
+    "expected": {
+      "name": "муки",
+      "kind": "exact",
+      "value": 200,
+      "unit": null
+    }
+  },
+  {
+    "id": "U21",
+    "text": "десяток яиц",
+    "expected": {
+      "name": "яиц",
+      "kind": "exact",
+      "value": 1,
+      "unit": "десяток"
+    }
+  },
+  {
+    "id": "C01",
+    "text": "1 кг 200 г муки",
+    "expected": {
+      "name": "муки",
+      "kind": "exact",
+      "value": 1200,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "C02",
+    "text": "1 л 250 мл воды",
+    "expected": {
+      "name": "воды",
+      "kind": "exact",
+      "value": 1250,
+      "unit": "мл"
+    }
+  },
+  {
+    "id": "C03",
+    "text": "1 г 250 мг соли",
+    "expected": {
+      "name": "соли",
+      "kind": "exact",
+      "value": 1.25,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "C04",
+    "text": "2 банки по 400 г томатов",
+    "expected": {
+      "name": "томатов",
+      "kind": "exact",
+      "value": 2,
+      "unit": "банка"
+    }
+  },
+  {
+    "id": "C05",
+    "text": "2 пачки масла по 180 г",
+    "expected": {
+      "name": "масла",
+      "kind": "exact",
+      "value": 2,
+      "unit": "пачка"
+    }
+  },
+  {
+    "id": "C06",
+    "text": "2 ст. л. с горкой муки",
+    "expected": {
+      "name": "муки",
+      "kind": "exact",
+      "value": 2,
+      "unit": "ст. л."
+    }
+  },
+  {
+    "id": "P01",
+    "text": "Мука — 200 г",
+    "expected": {
+      "name": "Мука",
+      "kind": "exact",
+      "value": 200,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "P02",
+    "text": "Мука (200 г)",
+    "expected": {
+      "name": "Мука",
+      "kind": "exact",
+      "value": 200,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "P03",
+    "text": "Мука 200 г",
+    "expected": {
+      "name": "Мука",
+      "kind": "exact",
+      "value": 200,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "P04",
+    "text": "Мука, 200 г",
+    "expected": {
+      "name": "Мука",
+      "kind": "exact",
+      "value": 200,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "P05",
+    "text": "Мука: 200 г",
+    "expected": {
+      "name": "Мука",
+      "kind": "exact",
+      "value": 200,
+      "unit": "г"
+    }
+  },
+  {
+    "id": "R01",
+    "text": "от 100 до 200 г муки",
+    "expected": {
+      "name": "муки",
+      "kind": "range",
+      "unit": "г",
+      "min": 100,
+      "max": 200
+    }
+  },
+  {
+    "id": "R02",
+    "text": "две-три щепотки соли",
+    "expected": {
+      "name": "соли",
+      "kind": "range",
+      "unit": "щепотка",
+      "min": 2,
+      "max": 3
+    }
+  },
+  {
+    "id": "Q01",
+    "text": "соль по вкусу",
+    "expected": {
+      "name": "соль",
+      "kind": "qualitative",
+      "unit": null
+    }
+  },
+  {
+    "id": "Q02",
+    "text": "неполный стакан муки",
+    "expected": {
+      "name": "муки",
+      "kind": "qualitative",
+      "unit": "стакан"
+    }
+  },
+  {
+    "id": "Q03",
+    "text": "не более 200 г муки",
+    "expected": {
+      "name": "муки",
+      "kind": "unknown",
+      "unit": "г"
+    }
+  },
+  {
+    "id": "X01",
+    "text": "1/0 г соли",
+    "expected": null
+  },
+  {
+    "id": "X02",
+    "text": "-2 г соли",
+    "expected": null
+  },
+  {
+    "id": "X03",
+    "text": "1 л 200 г соли",
+    "expected": null
+  },
+  {
+    "id": "X04",
+    "text": "5–2 г соли",
+    "expected": null
+  },
+  {
+    "id": "X05",
+    "text": "200гмуки",
+    "expected": null
+  },
+  {
+    "id": "X06",
+    "text": "2 кружки непонятного продукта",
+    "expected": null
+  },
+  {
+    "id": "X07",
+    "text": "1 2 г муки",
+    "expected": null
+  }
+]

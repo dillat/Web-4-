@@ -1,0 +1,2 @@
+# RecipeNER Web v0.8
+Stop Uvicorn, back up api/main.py, unpack into project root. Start with `.\.venv\Scripts\python.exe -m uvicorn api.main:app --host 127.0.0.1 --port 8000`. Open http://127.0.0.1:8000/ . Existing API routes precede static mount. No new dependencies. Check analysis, compare, export, session refresh, shopping edit and scaling. Scores are uncalibrated; quantities are scaled without unit conversion, unknown formats retained. No server history. Browser testing required.
