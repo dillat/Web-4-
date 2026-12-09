@@ -16,7 +16,7 @@
 
 Правила дают интерпретируемую отправную точку, важную для чисел, мер и русской морфологии. CRF проверяет, достаточно ли локальных признаков и зависимостей меток; RuBERT проверяет пользу контекстного представления. Постобработка отделена от модельного слоя: её польза для пользовательской структуры не тождественна приросту NER. Сравнение на одном Gold показало близкие результаты трёх методов и преимущество baseline по точности на исследуемом корпусе. Это не утверждение о превосходстве правил над трансформерами вообще. См. [FINAL_REPORT.md](FINAL_REPORT.md).
 
-## Источники (проверены 01.12.2026)
+## Источники (проверены 01.11.2026)
 
 1. Wróblewska A., Kaliska A., Pawłowski M., Wiśniewski D., Sosnowski W., Ławrynowicz A. TASTEset — Recipe Dataset and Food Entities Recognition Benchmark. 2022. https://arxiv.org/abs/2204.07775
 2. Goel M. et al. Deep Learning Based Named Entity Recognition Models for Recipes. LREC-COLING 2024. P. 4542–4554. https://aclanthology.org/2024.lrec-main.406/
